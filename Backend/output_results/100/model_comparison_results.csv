@@ -1,0 +1,10 @@
+Preprocessing,Model,Peran,Epoch,Val Acc Terbaik,Test Accuracy,Precision,Recall,F1-Score,Waktu Latih (mnt),Waktu Eval (dtk)
+Color,EfficientNetB0,Utama,91,97.31%,94.87%,95.05%,94.87%,94.83%,67.5,4.58
+Color,ResNet50,Pembanding,100,96.64%,95.31%,95.33%,95.31%,95.29%,84.2,4.67
+Color,DenseNet121,Pembanding,100,90.81%,93.08%,93.23%,93.08%,93.03%,112.9,4.59
+Grayscale,EfficientNetB0,Utama,100,95.07%,93.30%,93.34%,93.30%,93.27%,51.6,3.72
+Grayscale,ResNet50,Pembanding,88,93.27%,93.08%,93.14%,93.08%,93.08%,43.3,4.79
+Grayscale,DenseNet121,Pembanding,77,90.58%,87.28%,87.46%,87.28%,87.26%,37.0,4.34
+Segmented,EfficientNetB0,Utama,59,96.64%,95.09%,95.14%,95.09%,95.08%,37.1,3.93
+Segmented,ResNet50,Pembanding,100,97.53%,96.65%,96.67%,96.65%,96.65%,64.2,5.08
+Segmented,DenseNet121,Pembanding,91,94.62%,93.75%,93.82%,93.75%,93.73%,58.8,4.94
