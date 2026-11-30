@@ -1,4 +1,4 @@
-# TaniPintar — Web Deteksi Penyakit Padi
+# Si Padi — Web Deteksi Penyakit Padi
 
 Struktur proyek:
 ```
